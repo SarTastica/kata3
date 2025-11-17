@@ -10,7 +10,7 @@ public class Histogram {
         frequencies.put(key, frequencies.getOrDefault(key,0) + 1);
     }
 
-    public Map<String, Integer> getFrequencies{
+    public Map<String, Integer> getFrequencies(){
         return frequencies;
     }
 
